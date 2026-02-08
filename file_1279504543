@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="th" >
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, shrink-to-fit=no" name="viewport">
+  <meta name="revisit-after" content="1 days">
+
+  <title>ดาวน์โหลดวิดีโอ Instagram และรูปภาพ - โปรแกรมดาวน์โหลด Instagram</title>
+  <meta name="description" content="iGram เป็นเครื่องมือที่ช่วยให้คุณดาวน์โหลดวิดีโอ Instagram, Reels, รูปภาพ, IGTV และอัลบั้มได้ ใช้งานง่ายบนทุกอุปกรณ์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์" />
+
+  <link async rel="stylesheet" href="/css/app.css?id=8f01c023025a2f56144f87a61066c8f3">
+
+  <link rel="preconnect" href="https://googleads.g.doubleclick.net" />
+  <link rel="preconnect" href="https://ep1.adtrafficquality.google" />
+  <link rel="preconnect" href="https://fundingchoicesmessages.google.com" />
+
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="144x144" href="/img/android-chrome-144x144.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/android-chrome-192x192.png">
+  <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#5bbad5">
+
+  <link rel="apple-touch-icon" sizes="114x114" href="/img/icons/apple-touch-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/img/icons/apple-touch-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/img/icons/apple-touch-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/img/icons/apple-touch-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="57x57" href="/img/icons/apple-touch-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/img/icons/apple-touch-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/img/icons/apple-touch-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/icons/apple-touch-icon-76x76.png">
+  <link rel="apple-touch-startup-image" href="/img/icons/apple-touch-icon.png"/>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="iGram">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ดาวน์โหลดวิดีโอ Instagram และรูปภาพ - โปรแกรมดาวน์โหลด Instagram">
+  <meta name="twitter:site" content="https://igram.world/">
+  <meta name="twitter:description" content="iGram เป็นเครื่องมือที่ช่วยให้คุณดาวน์โหลดวิดีโอ Instagram, Reels, รูปภาพ, IGTV และอัลบั้มได้ ใช้งานง่ายบนทุกอุปกรณ์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์">
+  <meta name="twitter:image" content="https://igram.world/img/social-logo.jpg">
+  <meta name="twitter:image:alt" content="iGram">
+
+  <meta name="application-name" content="iGram">
+  <meta name="msapplication-TileColor" content="#9f00a7">
+  <meta name="msapplication-TileImage" content="/img/mstile-150x150.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <meta itemprop="image" content="/img/logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ดาวน์โหลดวิดีโอ Instagram และรูปภาพ - โปรแกรมดาวน์โหลด Instagram">
+  <meta property="og:description" content="iGram เป็นเครื่องมือที่ช่วยให้คุณดาวน์โหลดวิดีโอ Instagram, Reels, รูปภาพ, IGTV และอัลบั้มได้ ใช้งานง่ายบนทุกอุปกรณ์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์">
+  <meta property="og:url" content="https://igram.world/th/">
+  <meta property="og:image" content="https://igram.world/img/social-logo.jpg">
+  <meta property="og:locale" content="th">
+  <meta property="og:site_name" content="igram.world">
+
+  <link rel="canonical" href="https://igram.world/th/">
+      <link rel="alternate" hreflang="ar" href="https://igram.world/ar/">
+      <link rel="alternate" hreflang="bn" href="https://igram.world/bn/">
+      <link rel="alternate" hreflang="cs" href="https://igram.world/cs/">
+      <link rel="alternate" hreflang="de" href="https://igram.world/de/">
+      <link rel="alternate" hreflang="el" href="https://igram.world/el/">
+      <link rel="alternate" hreflang="en" href="https://igram.world/en1/">
+      <link rel="alternate" hreflang="es" href="https://igram.world/es/">
+      <link rel="alternate" hreflang="fa" href="https://igram.world/fa/">
+      <link rel="alternate" hreflang="fr" href="https://igram.world/fr/">
+      <link rel="alternate" hreflang="hi" href="https://igram.world/hi/">
+      <link rel="alternate" hreflang="hu" href="https://igram.world/hu/">
+      <link rel="alternate" hreflang="id" href="https://igram.world/id/">
+      <link rel="alternate" hreflang="it" href="https://igram.world/it/">
+      <link rel="alternate" hreflang="ja" href="https://igram.world/ja/">
+      <link rel="alternate" hreflang="ko" href="https://igram.world/ko/">
+      <link rel="alternate" hreflang="ms" href="https://igram.world/ms/">
+      <link rel="alternate" hreflang="nl" href="https://igram.world/nl/">
+      <link rel="alternate" hreflang="pl" href="https://igram.world/pl/">
+      <link rel="alternate" hreflang="pt" href="https://igram.world/pt/">
+      <link rel="alternate" hreflang="ro" href="https://igram.world/ro/">
+      <link rel="alternate" hreflang="ru" href="https://igram.world/ru/">
+      <link rel="alternate" hreflang="sk" href="https://igram.world/sk/">
+      <link rel="alternate" hreflang="sr" href="https://igram.world/sr/">
+      <link rel="alternate" hreflang="sv" href="https://igram.world/sv/">
+      <link rel="alternate" hreflang="th" href="https://igram.world/th/">
+      <link rel="alternate" hreflang="tr" href="https://igram.world/tr/">
+      <link rel="alternate" hreflang="vi" href="https://igram.world/vi/">
+      <link rel="alternate" hreflang="zh" href="https://igram.world/zh/">
+      <link rel="alternate" hreflang="x-default" href="https://igram.world/en1/">
+  
+      <script type="application/ld+json">
+      {
+          "@context": "http://schema.org",
+          "@graph": [
+              {
+                  "@type": "WebSite",
+                  "name": "iGram",
+                  "alternateName": [
+                      "i Gram",
+                      "iGram World",
+                      "Instagram Downloader",
+                      "Instagram Reels Downloader",
+                      "Story Saver"
+                  ],
+                  "url": "https://igram.world/th/"
+              },
+              {
+                  "@type": "Organization",
+                  "name": "iGram",
+                  "alternateName": "Instagram Downloader",
+                  "brand": [
+                      "Instagram Downloader",
+                      "Instagram Video Downloader",
+                      "Instagram Reels Downloader",
+                      "Instagram Photo Downloader",
+                      "Instagram Carousel Downloader",
+                      "IGTV Video Downloader",
+                      "Threads Video Downloader",
+                      "Story Saver"
+                  ],
+                  "description": "iGram is a tool to help users download video, reels, photos, stories from Instagram.",
+                  "url": "https://igram.world/th/",
+                  "email": "contact@igram.world",
+                  "logo": "https://igram.world/img/igram_logo.svg"
+              },
+              {
+                  "@type": "WebPage",
+                  "name": "ดาวน์โหลดวิดีโอ Instagram และรูปภาพ - โปรแกรมดาวน์โหลด Instagram",
+                  "primaryImageOfPage": {
+                      "@type":"ImageObject",
+                      "url":"https://igram.world/img/igram_logo.svg"
+                  },
+                  "inLanguage": "th",
+                  "description": "iGram เป็นเครื่องมือที่ช่วยให้คุณดาวน์โหลดวิดีโอ Instagram, Reels, รูปภาพ, IGTV และอัลบั้มได้ ใช้งานง่ายบนทุกอุปกรณ์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์",
+                  "url": "https://igram.world/th/"
+              },
+              {
+                  "@type": "WebApplication",
+                  "name": "iGram",
+                  "alternateName": [
+                      "i Gram",
+                      "iGram World",
+                      "Instagram Downloader",
+                      "Instagram Reels Downloader",
+                      "Story Saver"
+                  ],
+                  "url": "https://igram.world/th/",
+                  "image": "https://igram.world/img/igram_logo.svg",
+                  "operatingSystem": "Windows, Linux, iOS, Android, OSX, macOS",
+                  "applicationCategory": "UtilitiesApplication",
+                  "featureList": [
+                      "Instagram Downloader",
+                      "Instagram Video Downloader",
+                      "Instagram Reels Downloader",
+                      "Instagram Photo Downloader",
+                      "Instagram Carousel Downloader",
+                      "IGTV Video Downloader",
+                      "Threads Video Downloader",
+                      "Story Saver"
+                  ],
+                  "contentRating": "Everyone",
+                  "aggregateRating": {
+                      "@type": "AggregateRating",
+                      "ratingValue": "4.92",
+                      "reviewCount": "2883"
+                  },
+                  "offers": {
+                      "@type": "Offer",
+                      "price": "0"
+                  }
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "Video Downloader",
+                  "url": "https://igram.world/th/"
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "Reels Downloader",
+                  "url": "https://igram.world/th/reels-downloader"
+              },
+             {
+                  "@type": "SiteNavigationElement",
+                  "name": "Story Downloader",
+                  "url": "https://igram.world/th/story-saver"
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "Photo Downloader",
+                  "url": "https://igram.world/th/photo"
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "Carousel Downloder",
+                  "url": "https://igram.world/th/carousel"
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "IGTV Downloader",
+                  "url": "https://igram.world/th/igtv"
+              },
+              {
+                  "@type": "SiteNavigationElement",
+                  "name": "Threads Video Downloader",
+                  "url": "https://igram.world/th/threads-video-downloader"
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                                      {
+                      "@type": "Question",
+                      "name": "Instagram Video Downloader คืออะไร?",
+                      "text": "Instagram Video Downloader คืออะไร?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "iGram เป็นเครื่องมือออนไลน์ที่ให้คุณดาวน์โหลดรูปภาพ วิดีโอ Reels และ IGTV จาก Instagram เหมาะสำหรับการบันทึกไว้ดูแบบออฟไลน์ iGram Downloader ถือเป็นหนึ่งในเครื่องมือที่ดีที่สุด"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "iGram รองรับไฟล์รูปแบบใดบ้าง?",
+                      "text": "iGram รองรับไฟล์รูปแบบใดบ้าง?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "iGram ใช้งานได้บนทุกอุปกรณ์ที่มีเว็บเบราว์เซอร์ รองรับทั้งมือถือ แท็บเล็ต โน้ตบุ๊ก และคอมพิวเตอร์ รวมถึง Mac OS, Windows, iOS และ Linux ทำงานได้ดีกับเบราว์เซอร์ยอดนิยม เช่น Chrome, Firefox, Opera, Safari และ Chromium"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "iGram ใช้ได้กับอุปกรณ์ใด?",
+                      "text": "iGram ใช้ได้กับอุปกรณ์ใด?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "iGram Downloader เข้ากันได้กับอุปกรณ์ทุกชนิดที่มีเบราว์เซอร์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์ และรองรับระบบปฏิบัติการหลักทั้งหมด"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "มีข้อจำกัดจำนวนวิดีโอที่ดาวน์โหลดได้หรือไม่?",
+                      "text": "มีข้อจำกัดจำนวนวิดีโอที่ดาวน์โหลดได้หรือไม่?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "ไม่เลย! คุณสามารถดาวน์โหลดได้ไม่จำกัดจำนวน"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "สามารถดาวน์โหลดเนื้อหานอกจากวิดีโอได้หรือไม่?",
+                      "text": "สามารถดาวน์โหลดเนื้อหานอกจากวิดีโอได้หรือไม่?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "ได้แน่นอน! iGram รองรับการดาวน์โหลดรูปภาพ วิดีโอ Reels และ IGTV จาก Instagram แต่ไม่รองรับแพลตฟอร์มอื่น"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "วิธีการดาวน์โหลด Instagram ทำอย่างไร?",
+                      "text": "วิธีการดาวน์โหลด Instagram ทำอย่างไร?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": " ง่ายมาก!  คัดลอกลิงก์โพสต์ Instagram วางลิงก์ใน iGram แล้วกดดาวน์โหลด เลือกคุณภาพที่ต้องการแล้วบันทึก  "
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "สามารถดาวน์โหลดจากผู้ใช้ Instagram ทุกคนได้หรือไม่?",
+                      "text": "สามารถดาวน์โหลดจากผู้ใช้ Instagram ทุกคนได้หรือไม่?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "คุณสามารถดาวน์โหลดได้จากบัญชีสาธารณะเท่านั้น iGram เคารพความเป็นส่วนตัวของผู้ใช้ ดังนั้นจึงไม่รองรับการดาวน์โหลดจากบัญชีส่วนตัว"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "คุณภาพสูงสุดของภาพและวิดีโอที่ดาวน์โหลดได้คืออะไร?",
+                      "text": "คุณภาพสูงสุดของภาพและวิดีโอที่ดาวน์โหลดได้คืออะไร?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "ขึ้นอยู่กับไฟล์ต้นฉบับ โดยทั่วไป ภาพมีความละเอียดสูงสุด 1080x1350 พิกเซล และวิดีโอในระดับ HD (720p–1080p)"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "ทำไมควรใช้ iGram Downloader?",
+                      "text": "ทำไมควรใช้ iGram Downloader?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "เพราะใช้ง่าย รวดเร็ว และปลอดภัย รองรับทุกแพลตฟอร์มและช่วยให้คุณเก็บเนื้อหาไว้ใช้งานแบบออฟไลน์ได้สะดวก"
+                      }
+                    }
+                     ,                                       {
+                      "@type": "Question",
+                      "name": "ติดต่อ iGram ได้ที่ไหน?",
+                      "text": "ติดต่อ iGram ได้ที่ไหน?",
+                      "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "คุณสามารถส่งอีเมลหาเราได้ที่ info@igram.io เรายินดีช่วยเหลือเสมอ"
+                      }
+                    }
+                                                      ]
+              }
+          ]
+      }
+</script>
+  </head>
+
+<script>
+  function addMscStyles() {
+    const linkHref = '/css/media-search-controller.css?id=9e49867c9ca955aee25fff74eeb0555a';
+    if (!document.querySelector(`link[href="${linkHref}"]`)) {
+      let link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = linkHref;
+      document.head.appendChild(link);
+    }
+  }
+</script>
+<body>
+  <header class="header">
+  <nav class="header__nav">
+          <img src="/img/logo.svg" width="120" height="36" alt="iGram" loading="eager">
+        <nav class="header__block">
+              <a href="https://igram.world/th/faq" class=header__link data-gtag-click="footer-link-click:faq">
+    คำถามที่พบบ่อย
+  </a>
+        <div class="header__lang">
+          <button class="header__lang-button">
+            <img src="/img/lang/th.svg" alt="th" loading="eager"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                    d="M5.29303 7.29301C5.48056 7.10553 5.73487 7.00022 6.00003 7.00022C6.26519 7.00022 6.5195 7.10553 6.70703 7.29301L10 10.586L13.293 7.29301C13.3853 7.19749 13.4956 7.12131 13.6176 7.0689C13.7396 7.01649 13.8709 6.98891 14.0036 6.98775C14.1364 6.9866 14.2681 7.0119 14.391 7.06218C14.5139 7.11246 14.6255 7.18672 14.7194 7.28061C14.8133 7.3745 14.8876 7.48615 14.9379 7.60905C14.9881 7.73195 15.0134 7.86363 15.0123 7.99641C15.0111 8.12919 14.9835 8.26041 14.9311 8.38241C14.8787 8.50441 14.8025 8.61476 14.707 8.707L10.707 12.707C10.5195 12.8945 10.2652 12.9998 10 12.9998C9.73487 12.9998 9.48056 12.8945 9.29303 12.707L5.29303 8.707C5.10556 8.51948 5.00024 8.26517 5.00024 8C5.00024 7.73484 5.10556 7.48053 5.29303 7.29301Z"/>
+            </svg>
+          </button>
+          <ul class="header__lang-menu">
+                          <li>
+                                  <a href="https://igram.world/ar/" lang="ar">
+                    <img src="/img/lang/ar.svg" alt="ar" loading="eager"/>
+                    <span>العربة </span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/bn/" lang="bn">
+                    <img src="/img/lang/bn.svg" alt="bn" loading="eager"/>
+                    <span>भोजपुरी</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/cs/" lang="cs">
+                    <img src="/img/lang/cs.svg" alt="cs" loading="eager"/>
+                    <span>Čeština</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/de/" lang="de">
+                    <img src="/img/lang/de.svg" alt="de" loading="eager"/>
+                    <span>Deutsch</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/el/" lang="el">
+                    <img src="/img/lang/el.svg" alt="el" loading="eager"/>
+                    <span>Ελληνικά</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/en1/" lang="en">
+                    <img src="/img/lang/en.svg" alt="en" loading="eager"/>
+                    <span>English</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/es/" lang="es">
+                    <img src="/img/lang/es.svg" alt="es" loading="eager"/>
+                    <span>Español</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/fa/" lang="fa">
+                    <img src="/img/lang/fa.svg" alt="fa" loading="eager"/>
+                    <span>فارسی</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/fr/" lang="fr">
+                    <img src="/img/lang/fr.svg" alt="fr" loading="eager"/>
+                    <span>Français</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/hi/" lang="hi">
+                    <img src="/img/lang/hi.svg" alt="hi" loading="eager"/>
+                    <span>हिन्दी</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/hu/" lang="hu">
+                    <img src="/img/lang/hu.svg" alt="hu" loading="eager"/>
+                    <span>Magyar</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/id/" lang="id">
+                    <img src="/img/lang/id.svg" alt="id" loading="eager"/>
+                    <span>Bahasa Indonesia</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/it/" lang="it">
+                    <img src="/img/lang/it.svg" alt="it" loading="eager"/>
+                    <span>Italiano</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/ja/" lang="ja">
+                    <img src="/img/lang/ja.svg" alt="ja" loading="eager"/>
+                    <span>日本語</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/ko/" lang="ko">
+                    <img src="/img/lang/ko.svg" alt="ko" loading="eager"/>
+                    <span>한국어</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/ms/" lang="ms">
+                    <img src="/img/lang/ms.svg" alt="ms" loading="eager"/>
+                    <span>Bahasa Melayu</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/nl/" lang="nl">
+                    <img src="/img/lang/nl.svg" alt="nl" loading="eager"/>
+                    <span>Nederlands</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/pl/" lang="pl">
+                    <img src="/img/lang/pl.svg" alt="pl" loading="eager"/>
+                    <span>Polski</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/pt/" lang="pt">
+                    <img src="/img/lang/pt.svg" alt="pt" loading="eager"/>
+                    <span>Português</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/ro/" lang="ro">
+                    <img src="/img/lang/ro.svg" alt="ro" loading="eager"/>
+                    <span>Română</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/ru/" lang="ru">
+                    <img src="/img/lang/ru.svg" alt="ru" loading="eager"/>
+                    <span>Русский</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/sk/" lang="sk">
+                    <img src="/img/lang/sk.svg" alt="sk" loading="eager"/>
+                    <span>Slovenčina</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/sr/" lang="sr">
+                    <img src="/img/lang/sr.svg" alt="sr" loading="eager"/>
+                    <span>Српски</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/sv/" lang="sv">
+                    <img src="/img/lang/sv.svg" alt="sv" loading="eager"/>
+                    <span>Svenska</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <div>
+                    <img src="/img/lang/th.svg" alt="th"/>
+                    <span lang="th">ไทย / Phasa Thai</span>
+                  </div>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/tr/" lang="tr">
+                    <img src="/img/lang/tr.svg" alt="tr" loading="eager"/>
+                    <span>Türkçe</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/vi/" lang="vi">
+                    <img src="/img/lang/vi.svg" alt="vi" loading="eager"/>
+                    <span>Tiếng Việt</span>
+                  </a>
+                              </li>
+                          <li>
+                                  <a href="https://igram.world/zh/" lang="zh">
+                    <img src="/img/lang/zh.svg" alt="zh" loading="eager"/>
+                    <span>中文</span>
+                  </a>
+                              </li>
+                      </ul>
+        </div>
+          </nav>
+  </nav>
+</header>
+  <main id="app">
+      <section class="form-block">
+  <div class="form-block__wrapper">
+    <div class="pageTunerWrapper">
+  <div class="pageTunerWrapper__items">
+          <div class="pageTunerWrapper__item">
+                  <p>
+            <img src="/img/form/index.svg" alt="วิดีโอ" width="18" height="18" loading="lazy">
+            <span>วิดีโอ</span>
+          </p>
+              </div>
+          <div class="pageTunerWrapper__item">
+                  <a href="https://igram.world/th/photo" data-gtag-click="top_panel_photo_click">
+
+            <img src="/img/form/photo.svg" alt="รูปภาพ" width="18" height="18" loading="lazy">
+            <span>รูปภาพ</span>
+          </a>
+              </div>
+          <div class="pageTunerWrapper__item">
+                  <a href="https://igram.world/th/story-saver" data-gtag-click="top_panel_story_click">
+
+            <img src="/img/form/story-saver.svg" alt="เรื่องราว" width="18" height="18" loading="lazy">
+            <span>เรื่องราว</span>
+          </a>
+              </div>
+          <div class="pageTunerWrapper__item">
+                  <a href="https://igram.world/th/reels-downloader" data-gtag-click="top_panel_reels_click">
+
+            <img src="/img/form/reels-downloader.svg" alt="Reels" width="18" height="18" loading="lazy">
+            <span>Reels</span>
+          </a>
+              </div>
+          <div class="pageTunerWrapper__item">
+                  <a href="https://igram.world/th/igtv" data-gtag-click="top_panel_igtv_click">
+
+            <img src="/img/form/igtv.svg" alt="IGTV" width="18" height="18" loading="lazy">
+            <span>IGTV</span>
+          </a>
+              </div>
+      </div>
+</div>
+    <div class="form-block__content">
+      <h1 class="form-block__content-title">
+        โปรแกรมดาวน์โหลด Instagram
+      </h1>
+      <h2 class="form-block__content-subtitle">
+        ดาวน์โหลดวิดีโอ, Reels, รูปภาพ, IGTV, คารูเซลจาก Instagram
+      </h2>
+    </div>
+    <form class="search-form" onsubmit="return false">
+  <div class="search-form__field">
+    <label for="search-form-input" class="search-form__label">
+      <input @input="handleInputChange" @paste="handleInputPaste" type="text" id="search-form-input" v-model="query"
+             placeholder="ใส่ลิงค์ Instagram ที่นี่" class="search-form__input">
+    </label>
+    <div class="search-form__clipboard">
+      <button class="search-form__clipboard-paste" @click="handlePasteButtonClick" type="button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M8 9.1875C8 7.98129 8.98133 7 10.1875 7H15.5V4.1875C15.5 3.66973 15.0803 3.25 14.5625 3.25H11.4137C10.9807 2.50352 10.1733 2 9.25 2C8.32668 2 7.51929 2.50352 7.08633 3.25H3.9375C3.41973 3.25 3 3.66973 3 4.1875V17.3125C3 17.8303 3.41973 18.25 3.9375 18.25H8V9.1875ZM9.25 3.5625C9.76777 3.5625 10.1875 3.98223 10.1875 4.5C10.1875 5.01777 9.76777 5.4375 9.25 5.4375C8.73222 5.4375 8.3125 5.01777 8.3125 4.5C8.3125 3.98223 8.73222 3.5625 9.25 3.5625ZM16.4375 13.25H20.5V21.0625C20.5 21.5803 20.0803 22 19.5625 22H10.1875C9.66972 22 9.25 21.5803 9.25 21.0625V9.1875C9.25 8.66973 9.66972 8.25 10.1875 8.25H15.5V12.3125C15.5 12.8281 15.9219 13.25 16.4375 13.25ZM20.5 11.7633V12H16.75V8.25H16.9867C17.2353 8.25 17.4738 8.34877 17.6496 8.52457L20.2254 11.1004C20.4012 11.2762 20.5 11.5147 20.5 11.7633Z" fill="#4A4A4A"/>
+  </svg>
+        วาง
+      </button>
+      <button class="search-form__clipboard-clear" @click="handleClearButtonClick" style="display: none" type="reset">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+  <path d="M17 8L7 18" stroke="#4A4A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7 8L17 18" stroke="#4A4A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+        ล้าง
+      </button>
+    </div>
+  </div>
+  <button class="search-form__button" @click="handleSearchButtonClick" type="submit" :disabled="disabled">
+    ดาวน์โหลด
+  </button>
+</form>
+  </div>
+</section>
+<div class="search-result">
+  <output-component v-if="data" :query-type="queryType" :data="data"
+                    :ig-media-downloader-page-type="igMediaDownloaderPageType" @too-many-requests="handleTooManyRequests" @require-captcha="handleRequireCaptcha"></output-component>
+  <loader-component :is-loading="isLoading" :query-type="queryType"></loader-component>
+  <faq-component></faq-component>
+  <captcha-component v-if="isShowCaptcha" @success-submit="handleSuccessSubmitCaptcha"
+                     @hide="handleHideCaptcha"></captcha-component>
+  <error-component v-if="isError" :message="errorMessage"></error-component>
+</div>
+
+<hide-content></hide-content>
+  <section class="how-to hide-on-request">
+  <div class="how-to__text">
+    <h2>วิธีดาวน์โหลดวิดีโอจาก Instagram</h2>
+      </div>
+  <div class="how-to__card">
+          <div class="how-to__card-item">
+        <img src="/img/how-to/copy-url.webp" alt="คัดลอกลิงก์" loading="eager" width="320" height="180">
+        <div class="how-to__separator how-to__separator_count-1">
+          <span>1</span>
+        </div>
+        <div class="how-to__content">
+          <h3>คัดลอกลิงก์</h3>
+          <p>เริ่มจากเปิดแอป Instagram หรือเว็บไซต์ แล้วคัดลอกลิงก์ของวิดีโอ, Reels, คารูเซล หรือ IGTV ที่คุณต้องการดาวน์โหลด</p>
+        </div>
+      </div>
+          <div class="how-to__card-item">
+        <img src="/img/how-to/paste-url.webp" alt="วางลิงก์" loading="eager" width="320" height="180">
+        <div class="how-to__separator how-to__separator_count-2">
+          <span>2</span>
+        </div>
+        <div class="how-to__content">
+          <h3>วางลิงก์</h3>
+          <p>กลับมาที่เว็บไซต์ iGram วางลิงก์ลงในช่องค้นหาด้านบนของหน้า แล้วคลิกปุ่ม &#039;ดาวน์โหลด&#039;</p>
+        </div>
+      </div>
+          <div class="how-to__card-item">
+        <img src="/img/how-to/click-download.webp" alt="ดาวน์โหลด" loading="eager" width="320" height="180">
+        <div class="how-to__separator how-to__separator_count-3">
+          <span>3</span>
+        </div>
+        <div class="how-to__content">
+          <h3>ดาวน์โหลด</h3>
+          <p>ระบบจะแสดงผลลัพธ์พร้อมตัวเลือกคุณภาพหลายแบบ เลือกแบบที่ต้องการแล้วกดดาวน์โหลด</p>
+        </div>
+      </div>
+      </div>
+</section>
+  <section class="text-block hide-on-request">
+  <h2>ดาวน์โหลดวิดีโอและรูปภาพจาก Instagram</h2>
+  <p>iGram Downloader เป็นเครื่องมือออนไลน์ที่ใช้งานง่าย ช่วยให้คุณดาวน์โหลดวิดีโอ รูปภาพ Reels และ IGTV จาก Instagram ได้สะดวก คุณสามารถเก็บเนื้อหาไว้ดูภายหลังได้ แม้จะออฟไลน์ก็ตาม ครั้งต่อไปที่เจอโพสต์ที่อยากบันทึก ใช้ iGram แล้วเซฟเก็บไว้ได้ทันที!</p>
+</section>
+  <section class="features hide-on-request">
+  <h2>คุณสมบัติของ iGram Instagram Downloader</h2>
+  <div class="features__list">
+          <div class="features__list-item">
+        <img src="/img/features/photos.webp" alt="ดาวน์โหลดรูปภาพ" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลดรูปภาพ</h3>
+          <p>iGram ช่วยให้คุณดาวน์โหลดทั้งรูปภาพเดี่ยวจากโพสต์และหลายภาพจากโพสต์แบบคารูเซลได้อย่างง่ายดาย</p>
+        </div>
+      </div>
+          <div class="features__list-item">
+        <img src="/img/features/story.webp" alt="ดาวน์โหลดสตอรี่" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลดสตอรี่</h3>
+          <p>โปรแกรมดาวน์โหลดสตอรี่ Instagram ของเราเหมาะสำหรับการบันทึก ดู และใช้ซ้ำสตอรี่ แม้หมดเวลา 24 ชั่วโมงแล้ว ดาวน์โหลดได้เพียงไม่กี่คลิก ไม่ต้องติดตั้งแอปเพิ่ม!</p>
+        </div>
+      </div>
+          <div class="features__list-item">
+        <img src="/img/features/video.webp" alt="ดาวน์โหลดวิดีโอ" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลดวิดีโอ</h3>
+          <p>iGram ถูกออกแบบมาเพื่อให้คุณดาวน์โหลดวิดีโอจาก Instagram ได้ตามต้องการ ไม่ว่าจะเป็นวิดีโอเดี่ยวหรือหลายวิดีโอจากคารูเซล</p>
+        </div>
+      </div>
+          <div class="features__list-item">
+        <img src="/img/features/reels.webp" alt="ดาวน์โหลด Reels" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลด Reels</h3>
+          <p>Reels เป็นฟีเจอร์วิดีโอใหม่ของ Instagram ที่คล้ายกับ TikTok iGram ช่วยคุณดาวน์โหลด Reels เก็บไว้ดูเมื่อไรก็ได้</p>
+        </div>
+      </div>
+          <div class="features__list-item">
+        <img src="/img/features/igtv.webp" alt="ดาวน์โหลด IGTV" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลด IGTV</h3>
+          <p>วิดีโอ IGTV มักมีความยาว หากไม่มีเวลาดูทันที คุณสามารถดาวน์โหลดด้วย iGram เพื่อเก็บไว้ดูภายหลังได้โดยไม่ต้องใช้อินเทอร์เน็ต</p>
+        </div>
+      </div>
+          <div class="features__list-item">
+        <img src="/img/features/carousel.webp" alt="ดาวน์โหลดคารูเซล" loading="lazy" width="312" height="180">
+        <div class="features__list-content">
+          <h3>ดาวน์โหลดคารูเซล</h3>
+          <p>โพสต์คารูเซล (อัลบั้ม/แกลเลอรี) ช่วยแชร์รูปหลายรูปหรือวิดีโอหลายคลิปได้ iGram เป็นเครื่องมือที่สมบูรณ์แบบสำหรับการดาวน์โหลดโพสต์คารูเซลเหล่านี้</p>
+        </div>
+      </div>
+        </div>
+</section>
+  <section class="benefits hide-on-request">
+  <h2>ข้อดีของ iGram Downloader</h2>
+  <p>ดาวน์โหลดวิดีโอจาก Instagram ได้ในไม่กี่คลิก โดยไม่เสียคุณภาพ หลีกเลี่ยงแอปที่ไม่น่าเชื่อถือ และเพลิดเพลินกับวิดีโอในความคมชัดสูง</p>
+  <ul class="benefits__list">
+          <li>
+        <img src="/img/benefits/download.svg" width="42" height="42" loading="lazy" alt="ดาวน์โหลดเร็ว">
+        <h3>ดาวน์โหลดเร็ว</h3>
+        <p>เซิร์ฟเวอร์ของเราปรับแต่งให้รองรับความเร็วสูงสุด</p>
+      </li>
+          <li>
+        <img src="/img/benefits/monitor.svg" width="42" height="42" loading="lazy" alt="ใช้ได้กับทุกอุปกรณ์">
+        <h3>ใช้ได้กับทุกอุปกรณ์</h3>
+        <p>ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์ iGram ใช้งานได้ครบ</p>
+      </li>
+          <li>
+        <img src="/img/benefits/thumbs-up.svg" width="42" height="42" loading="lazy" alt="คุณภาพสูง">
+        <h3>คุณภาพสูง</h3>
+        <p>ดาวน์โหลดเนื้อหาในคุณภาพต้นฉบับโดยไม่สูญเสียความคมชัด</p>
+      </li>
+          <li>
+        <img src="/img/benefits/shield.svg" width="42" height="42" loading="lazy" alt="ปลอดภัย">
+        <h3>ปลอดภัย</h3>
+        <p>ไม่ต้องเข้าสู่ระบบ และทุกการดาวน์โหลดจะถูกประมวลผลอย่างปลอดภัย</p>
+      </li>
+      </ul>
+</section>
+  <section class="mobile-app hide-on-request" data-gtag-show="mobileapp_block_show">
+  <div class="mobile-app__wrapper">
+    <div class="mobile-app__image">
+      <img src="/img/mobile-app/app.webp" width="480" height="330" loading="lazy" alt="Mobile app">
+    </div>
+    <div class="mobile-app__content">
+      <h2>ดาวน์โหลด Instagram ด้วยแอปมือถือ</h2>
+      <p>ดาวน์โหลดรูปภาพ วิดีโอ Reels และ IGTV เพียงคลิกเดียว! แอปของเรามีความเร็วสูง คมชัดระดับ HD และไม่มีลายน้ำ</p>
+      <a href="https://downloadhelper.app/download/apk/latest.apk" target="_blank" data-gtag-click="mobileapp_block_install_click">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M8.25003 2.83333C8.25003 2.3731 8.62313 2 9.08336 2H14.9167C15.3769 2 15.75 2.3731 15.75 2.83333V9.5H19.9167C20.2579 9.5 20.5646 9.70794 20.6908 10.0249C20.8171 10.3418 20.7375 10.7037 20.4898 10.9383L12.5732 18.4383C12.2517 18.7428 11.7483 18.7428 11.4269 18.4383L3.51024 10.9383C3.26258 10.7037 3.18294 10.3418 3.30923 10.0249C3.43551 9.70794 3.74221 9.5 4.08336 9.5H8.25003V2.83333Z" fill="white"/>
+          <path d="M21 21.3333H3V23.3333H21V21.3333Z" fill="white"/>
+        </svg>
+        ติดตั้งตอนนี้
+      </a>
+    </div>
+  </div>
+</section>
+  <section class="faq">
+      <h2 class="faq__title">คำถามที่พบบ่อย (FAQ)</h2>
+        <p class="faq__text">เรารวบรวมคำถามที่พบบ่อยเกี่ยวกับ iGram Downloader หากไม่พบคำตอบ โปรดติดต่อเราผ่านอีเมลในหน้าติดต่อ</p>
+    <ul class="faq__list">
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">Instagram Video Downloader คืออะไร?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">iGram เป็นเครื่องมือออนไลน์ที่ให้คุณดาวน์โหลดรูปภาพ วิดีโอ Reels และ IGTV จาก Instagram เหมาะสำหรับการบันทึกไว้ดูแบบออฟไลน์ <b>iGram Downloader</b> ถือเป็นหนึ่งในเครื่องมือที่ดีที่สุด</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">iGram รองรับไฟล์รูปแบบใดบ้าง?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">iGram ใช้งานได้บนทุกอุปกรณ์ที่มีเว็บเบราว์เซอร์ รองรับทั้งมือถือ แท็บเล็ต โน้ตบุ๊ก และคอมพิวเตอร์ รวมถึง Mac OS, Windows, iOS และ Linux ทำงานได้ดีกับเบราว์เซอร์ยอดนิยม เช่น Chrome, Firefox, Opera, Safari และ Chromium</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">iGram ใช้ได้กับอุปกรณ์ใด?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">iGram Downloader เข้ากันได้กับอุปกรณ์ทุกชนิดที่มีเบราว์เซอร์ ไม่ว่าจะเป็นมือถือ แท็บเล็ต หรือคอมพิวเตอร์ และรองรับระบบปฏิบัติการหลักทั้งหมด</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">มีข้อจำกัดจำนวนวิดีโอที่ดาวน์โหลดได้หรือไม่?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">ไม่เลย! คุณสามารถดาวน์โหลดได้ไม่จำกัดจำนวน</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">สามารถดาวน์โหลดเนื้อหานอกจากวิดีโอได้หรือไม่?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">ได้แน่นอน! iGram รองรับการดาวน์โหลดรูปภาพ วิดีโอ Reels และ IGTV จาก Instagram แต่ไม่รองรับแพลตฟอร์มอื่น</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">วิธีการดาวน์โหลด Instagram ทำอย่างไร?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <div itemprop="text"> <p class="font-bold">ง่ายมาก!</p> <ul> <li>คัดลอกลิงก์โพสต์ Instagram</li> <li>วางลิงก์ใน iGram แล้วกดดาวน์โหลด</li> <li>เลือกคุณภาพที่ต้องการแล้วบันทึก</li> </ul> </div>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">สามารถดาวน์โหลดจากผู้ใช้ Instagram ทุกคนได้หรือไม่?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">คุณสามารถดาวน์โหลดได้จากบัญชีสาธารณะเท่านั้น <b>iGram</b> เคารพความเป็นส่วนตัวของผู้ใช้ ดังนั้นจึงไม่รองรับการดาวน์โหลดจากบัญชีส่วนตัว</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">คุณภาพสูงสุดของภาพและวิดีโอที่ดาวน์โหลดได้คืออะไร?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">ขึ้นอยู่กับไฟล์ต้นฉบับ โดยทั่วไป ภาพมีความละเอียดสูงสุด 1080x1350 พิกเซล และวิดีโอในระดับ HD (720p–1080p)</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">ทำไมควรใช้ iGram Downloader?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">เพราะใช้ง่าย รวดเร็ว และปลอดภัย รองรับทุกแพลตฟอร์มและช่วยให้คุณเก็บเนื้อหาไว้ใช้งานแบบออฟไลน์ได้สะดวก</p>
+        </div>
+      </liprop=>
+          <li class="faq__item">
+        <button class="faq__item-question">
+          <h3 itemprop="name">ติดต่อ iGram ได้ที่ไหน?</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+               class="faq__item-svg">
+            <g opacity="0.7">
+              <path d="M4 8L12 16L20 8" stroke="#101010" stroke-width="2.66667" stroke-linecap="round"
+                    stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </button>
+        <div class="faq__item-answer">
+          <p itemprop="text">คุณสามารถส่งอีเมลหาเราได้ที่ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="10797e767f50797762717d3e797f">[email&#160;protected]</a> เรายินดีช่วยเหลือเสมอ</p>
+        </div>
+      </liprop=>
+      </ul>
+</section>
+  </main>
+  <footer class="footer">
+  <nav class="footer__nav">
+          <img loading="lazy" class="object-none object-center" src="/img/logo.svg" width="120" height="36"
+           alt="iGram">
+        <div class="footer__links">
+      <ul class="footer__link footer__link-main">
+        <li>
+          <span  >
+    เครื่องมือดาวน์โหลด Instagram
+  </span>
+        </li>
+        <li>
+          <a href="https://igram.world/th/carousel"  data-gtag-click="footer-link-click:carousel">
+    ดาวน์โหลดคารูเซล IG
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/th/igtv"  data-gtag-click="footer-link-click:igtv">
+    ดาวน์โหลด IGTV IG
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/th/photo"  data-gtag-click="footer-link-click:photo">
+    โหลดรูปไอจี
+  </a>
+        </li>
+      </ul>
+      <ul class="footer__link footer__link-submain">
+        <li>
+          <a href="https://igram.world/th/reels-downloader"  data-gtag-click="footer-link-click:reels-downloader">
+    โหลด Reels IG
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/th/story-saver"  data-gtag-click="footer-link-click:story-saver">
+    โหลดสตอรี่ไอจี
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/th/threads-video-downloader"  data-gtag-click="footer-link-click:threads-video-downloader">
+    ดาวน์โหลดวิดีโอ Threads IG
+  </a>
+        </li>
+      </ul>
+      <ul class="footer__link footer__link-about">
+        <li>
+          <a href="https://igram.world/contact-us"  data-gtag-click="footer-link-click:contact-us">
+    ติดต่อ
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/privacy-policy"  data-gtag-click="footer-link-click:privacy-policy">
+    นโยบายความเป็นส่วนตัว
+  </a>
+        </li>
+        <li>
+          <a href="https://igram.world/terms-and-conditions"  data-gtag-click="footer-link-click:terms-and-conditions">
+    ข้อตกลงและเงื่อนไข
+  </a>
+        </li>
+      </ul>
+          </div>
+  </nav>
+  <div class="footer__copyright">
+    <div class="footer__copyright-preview">
+      <a href="/cdn-cgi/l/email-protection#22414d4c56434156624b4550434f0c554d504e46"><span class="__cf_email__" data-cfemail="f794989983969483b79e9085969ad98098859b93">[email&#160;protected]</span></a>
+    </div>
+    <div class="footer__copyright-block">
+      <p class="footer__copyright-block-info">
+        <strong>We are not affiliated with Instagram or Meta</strong>
+      </p>
+      <p class="footer__copyright-block-info">
+        © 2020-2026 iGram. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+  <!-- Google tag (gtag.js) -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-99VS1KX9CV"></script>
+  <script async>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    function faqTabOpened(index) {
+      gtag('event', 'faq', {
+        'question_number': index + 1
+      });
+    }
+
+    if (/instagram-profile-downloader/.test(window.location.pathname)) {
+      gtag('event', 'avatar_downloader_open');
+    }
+
+    gtag('config', 'G-99VS1KX9CV');
+  </script>
+
+  <script async src="/js/app.js?id=b4f294c8abb282e67ceb68e7e8483b26"></script>
+</body>
+</html>
